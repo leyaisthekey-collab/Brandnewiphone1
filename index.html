@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Congratulations!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #000000, #434343);
+            text-align: center;
+            color: white;
+        }
+        .container {
+            margin-top: 50px;
+        }
+        h1 {
+            font-size: 3em;
+            color: gold;
+        }
+        .phone-img {
+            width: 250px;
+            margin: 15px;
+            border-radius: 20px;
+        }
+        .btn {
+            background-color: gold;
+            color: black;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        /* Popup styling */
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .popup img {
+            width: 300px;
+            border-radius: 20px;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 30px;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎉 Congratulations! 🎉</h1>
+    <p>You won a brand new iPhone 17 Pro Max!</p>
+
+    <img src="https://powermaccenter.com/cdn/shop/files/IMG-18066212_m_jpeg_1_74596ba7-3db5-4ec2-ae86-6fde898ff3bc.jpg?v=1757470736" class="phone-img">
+
+    <br><br>
+
+    <button class="btn" onclick="openPopup()">
+        Claim Now
+    </button>
+</div>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+    <span class="close-btn" onclick="closePopup()">&times;</span>
+    <img src="https://scontent.fmnl9-1.fna.fbcdn.net/v/t39.30808-1/588648542_847202028082837_3258280491959703881_n.jpg?stp=cp6_dst-jpg_s200x200_tt6&_nc_cat=108&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGS8RJTGpBj9goi8XAxK7zLMqHZAPj8mysyodkA-PybK0s7fKQom5qqwNyXylXYTrxhSBJuW1t5ZgEdEnZV-1Pd&_nc_ohc=7PTivmXou-YQ7kNvwFVkjAL&_nc_oc=AdpPCqs8_Qg3HOC7ztQvU1gh5X-E_Q6EwDzSerwpaNsGMhH9uwNVh-Qav5nuO7xgEm0&_nc_zt=24&_nc_ht=scontent.fmnl9-1.fna&_nc_gid=aShVWXUGjmRyhnsiCMNEPA&_nc_ss=7a3a8&oh=00_Af2fBr_-wcZrz3di4e1McIrmzDx2722xcjEW0_-DMNa1dQ&oe=69E2A9AA">
+</div>
+
+<script>
+function openPopup() {
+    document.getElementById("popup").style.display = "flex";
+}
+
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
